@@ -1,0 +1,58 @@
+body {
+  width: 100vw;
+  height: 100vh;
+  object-fit: cover;
+  display: block;
+  color: blue;
+}
+
+h1,h2,p {
+  color: white;
+  font-size: 30px;
+}
+
+* {
+  text-align: center;
+}
+
+#form {
+  width: 25%;          /* Smaller width */
+  min-height: 350px;   /* Reduce height */
+  margin: 50px auto;
+  padding: 20px;       /* Less padding */
+
+  background-image: url("https://images8.alphacoders.com/140/thumbbig-1401469.webp");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  color: oklab(55.035000000000004% 0.19114 0.10332);
+
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;
+
+  border-radius: 15px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
+ font-family: "Times New Roman", serif;
+ font-weight: bold;
+}
+#id {
+  margin-top: 0;
+  margin-bottom: 20px;
+}
+
+.details {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.details input {
+  margin-bottom: 15px;
+}
+
+#heading {
+  color: rgb(214, 17, 17);
+}
